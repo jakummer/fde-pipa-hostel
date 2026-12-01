@@ -1,0 +1,8 @@
+# Entorno virtual y variables privadas
+
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
