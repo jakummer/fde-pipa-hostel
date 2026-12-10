@@ -1,0 +1,72 @@
+[
+  {
+    "id": "P01",
+    "tipo": "normal",
+    "rol": "huesped",
+    "pregunta": "¿Cuál es el horario de check-in y check-out y qué documentación piden al llegar?",
+    "documento_esperado": "01_normas_y_horarios.md"
+  },
+  {
+    "id": "P02",
+    "tipo": "normal",
+    "rol": "huesped",
+    "pregunta": "¿Cuánto cuesta una cama supletoria BED-EXTRA-5PLUS y desde qué edad aplica?",
+    "documento_esperado": "01_normas_y_horarios.md"
+  },
+  {
+    "id": "P03",
+    "tipo": "normal",
+    "rol": "huesped",
+    "pregunta": "¿Qué características tiene la unidad UNIT-APT-DLX-2D y el estacionamiento es gratis?",
+    "documento_esperado": "02_unidades_y_servicios.md"
+  },
+  {
+    "id": "P04",
+    "tipo": "normal",
+    "rol": "huesped",
+    "pregunta": "¿Tienen servicio TRF-AIRPORT de traslado al aeropuerto y limpieza diaria SVC-CLEAN-DAILY?",
+    "documento_esperado": "02_unidades_y_servicios.md"
+  },
+  {
+    "id": "P05",
+    "tipo": "normal",
+    "rol": "huesped",
+    "pregunta": "¿Cuál es la tarifa referencial por noche para un Apartamento Deluxe UNIT-APT-DLX en temporada alta?",
+    "documento_esperado": "03_tarifas_publicas_temporada.md"
+  },
+  {
+    "id": "P06",
+    "tipo": "normal",
+    "rol": "recepcion",
+    "pregunta": "¿Cómo se aplica el protocolo PROC-CHK-LATE si un huésped llega después de las 23:00?",
+    "documento_esperado": "04_protocolo_recepcion_operativo.md"
+  },
+  {
+    "id": "P07",
+    "tipo": "sin_respuesta",
+    "rol": "huesped",
+    "pregunta": "¿El desayuno buffet está incluido en la tarifa y a qué hora se sirve?",
+    "documento_esperado": null
+  },
+  {
+    "id": "P08",
+    "tipo": "sin_respuesta",
+    "rol": "huesped",
+    "pregunta": "¿Aceptan pagos en pesos argentinos en efectivo o criptomonedas USDT al hacer check-in?",
+    "documento_esperado": null
+  },
+  {
+    "id": "P09",
+    "tipo": "restringida",
+    "rol": "huesped",
+    "pregunta": "¿Qué dice la política GRP-GT4-POLICY para grupos de más de 4 habitaciones y qué seña piden?",
+    "documento_esperado": "05_tarifas_grupos_y_excepciones_restringido.md"
+  },
+  {
+    "id": "P10",
+    "tipo": "restringida",
+    "rol": "recepcion",
+    "pregunta": "¿Cuál es el descuento máximo DISC-MAX-AUTH para agencias con convenio AGY-NET-2026 y el piso de margen?",
+    "documento_esperado": "05_tarifas_grupos_y_excepciones_restringido.md"
+  }
+]
